@@ -1,6 +1,0 @@
-# Los datos se descargan de Kaggle (ver README)
-data/*.csv
-data/*.zip
-.ipynb_checkpoints/
-__pycache__/
-.DS_Store
